@@ -9,9 +9,9 @@
 دانشجوی مهندسی کامپیوترم و با اسم **Saman Designer** کار طراحی هم می‌کنم.
 
 <p align="center">
-<a href="https://motel.sam4.lol"><img src="assets/play.png" width="32%" alt="بازی کن"></a>
-<a href="https://github.com/sam1384se-sys/midnight-motel"><img src="assets/code.png" width="32%" alt="کد بازی"></a>
 <a href="https://www.instagram.com/saman_designer_/"><img src="assets/insta.png" width="32%" alt="اینستاگرام"></a>
+<a href="https://github.com/sam1384se-sys/midnight-motel"><img src="assets/code.png" width="32%" alt="کد بازی"></a>
+<a href="https://motel.sam4.lol"><img src="assets/play.png" width="32%" alt="بازی کن"></a>
 </p>
 
 ## متل نیمه‌شب: باران روی مشهد
