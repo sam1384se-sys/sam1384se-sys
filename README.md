@@ -30,7 +30,7 @@
 
 ## 📫 ارتباط با من
 
-اینستاگرام: **[@saman_designer_](https://www.instagram.com/saman_designer_/)**
+اینستاگرام: **[&lrm;@saman_designer_&lrm;](https://www.instagram.com/saman_designer_/)**
 
 اگه بازی رو امتحان کردی و باگی دیدی، [اینجا بهم بگو](https://github.com/sam1384se-sys/midnight-motel/issues).
 
